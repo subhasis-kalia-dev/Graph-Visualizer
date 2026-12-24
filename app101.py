@@ -1,6 +1,5 @@
 import tkinter as tk
 from tkinter import ttk, font
-import time
 from collections import deque
 
 # --- Constants ---
